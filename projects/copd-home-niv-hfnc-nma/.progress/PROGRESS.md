@@ -1,6 +1,6 @@
 # Pipeline progress — copd-home-niv-hfnc-nma
 
-_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:13:40Z (session `b2400f0d`)._
+_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:13:53Z (session `b2400f0d`)._
 
 | Stage | What it holds | Done | Files |
 |---|---|---|---|
@@ -35,7 +35,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/copd-home-niv-hfnc-nma
-⏰ Checked: 2026-12-19T08:13:40.396540Z
+⏰ Checked: 2026-12-19T08:13:54.024199Z
 ✅ Completion: 55%
 🎯 Current Stage: 04_fulltext
 ➡️  Next Action: Complete 04_fulltext (Full-text Retrieval & Screening)
