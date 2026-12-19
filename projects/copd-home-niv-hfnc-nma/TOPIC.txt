@@ -1,0 +1,9 @@
+Home noninvasive ventilation modes and domiciliary high-flow nasal cannula for chronic hypercapnic COPD: a network meta-analysis
+
+Population: adults with stable chronic hypercapnic COPD (PaCO2 >= 45-52 mmHg) treated at home.
+Interventions (separate nodes): home NIV by mode (fixed-pressure bilevel S/ST, high-intensity/high-pressure NIV, volume-assured pressure support e.g. AVAPS, auto-EPAP/other modes), domiciliary HFNC, CPAP.
+Comparators (separate nodes): long-term oxygen therapy (LTOT/oxygen alone), standard care.
+Outcomes: PaCO2 (mean difference) primary candidate; mortality and exacerbation/readmission (risk ratio); QoL (SGRQ), adherence.
+Design: RCTs (parallel and crossover).
+Databases: PubMed + Scopus. Date 2015-2026. Languages: English and Chinese.
+Preliminary analysis type: nma_candidate (confirm after screening).

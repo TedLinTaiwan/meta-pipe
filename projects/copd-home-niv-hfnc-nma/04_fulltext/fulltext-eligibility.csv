@@ -1,0 +1,25 @@
+pmid,first_author_year,decision,reason,fulltext_source
+28528348,Murphy 2017 (HOT-HMV),include,"Home NIV + O2 vs O2 alone; persistent hypercapnia post-exacerbation (PaCO2 >53 mmHg, stable 2-4 wk after acidaemia resolved); 12 mo",PMC5710342 (abstract only in PMC)
+37746028,Ostergaard 2023 (LT-NIV),include,"Long-term high-pressure NIV vs standard care after AHRF; stopped early (n=55)",PMC10512815
+35771533,Nagata 2022,include,"HFNC+LTOT vs LTOT; stable hypercapnic COPD (PaCO2>=45); 52 wk",PMC9746854
+29283682,Nagata 2018,include,"HFNC+LTOT vs LTOT; stable hypercapnic COPD; 6-wk crossover (n=32)",abstract only (no PMC full text)
+31308647,Braunlich 2019,include,"HFNC vs NIV; stable hypercapnic COPD (pCO2>=50); 6-wk crossover (n=102)",PMC6615713
+28490871,Zhou 2017,include,"NPPV (built-in software) + LTOT vs LTOT; stable hypercapnic COPD; 3 mo",PMC5413540
+32143652,Assiut AVAPS 2020,include,"ST/AVAPS vs ST/BiPAP; stable hypercapnic COPD; 6 mo; data internally inconsistent (high risk)",PMC7059298
+40589905,Storre/Braunlich 2025 nocturnal NHF,include_no_PaCO2,"NHF vs LTOT 4-wk crossover post-exacerbation; primary PtcCO2; no PaCO2 or mortality extractable; not pooled",PMC12208599
+26867542,Ostergaard 2016,exclude,"Study protocol of 37746028 (same trial)",
+31484786,Duiverman 2020,exclude,"Home vs in-hospital initiation of the same NIV; delivery strategy, not a node contrast",
+43081039,OCONIV 2026,exclude,"Outpatient vs inpatient follow-up strategy",
+38495520,IoT-NPPV 2024,exclude,"Telemonitoring management strategy; NIV the same in both arms",
+40259286,CPRNG 2025,exclude,"NIV bundled with pulmonary rehabilitation (co-intervention)",
+39909832,Nursing 2025,exclude,"NIV bundled with nursing/nebulisation programme",
+35058690,Bench 2022,exclude,"Bench + 10-patient physiological study",
+34170241,Zheng 2022,exclude,"CPAP vs bilevel in obesity hypoventilation with obstructive airway disease (not a COPD population); only CPAP candidate -> CPAP node empty",
+34168472,Cost-effectiveness 2021,exclude,"Economic analysis, not primary RCT report",
+33208303,Post-hoc 2020,exclude,"Post-hoc secondary analysis of a hypoxic-failure HFNC trial",
+29713153,Storgaard 2018 (hypoxaemic),exclude,"Chronic hypoxaemic respiratory failure; hypercapnia not required",
+33092618,Rescue2 protocol,exclude,"Protocol without results",
+31931776,HFNC pilot 2020,exclude,"Single-arm prospective pilot post-AHRF",
+29602814,PSG vs LRM 2019,exclude,"NIV set-up strategy in COPD-OSA overlap; not a node contrast",
+27018995,Tele-assistance 2016,exclude,"Retrospective study",
+41885563,iVAPS-AE vs PSG 2026,exclude,"Mixed chronic respiratory failure, COPD not separable at abstract level; no PMC full text; verify if data are requested",

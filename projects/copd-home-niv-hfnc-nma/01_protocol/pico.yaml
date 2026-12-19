@@ -1,0 +1,67 @@
+population:
+  description: "Adults (>=18 y) with stable chronic hypercapnic COPD managed at home (daytime PaCO2 >= 45 mmHg, FEV1/FVC < 0.70); includes persistent hypercapnia after an exacerbation once clinically stable. Excludes acute exacerbation / inpatient initiation studies, and populations other than COPD unless COPD data are reported separately."
+  age_range: ">=18"
+  condition: "chronic hypercapnic COPD"
+intervention:
+  description: "Home / domiciliary respiratory support, each as a separate node: fixed-pressure bilevel NIV (S/ST); high-intensity (high-pressure, high-rate) NIV; volume-assured pressure support (AVAPS/iVAPS, incl. auto-EPAP); other advanced or auto-titrating NIV modes; domiciliary high-flow nasal cannula (HFNC); CPAP."
+comparison:
+  description: "Long-term oxygen therapy / oxygen alone (separate node); standard care without ventilatory support (separate node); and any other node above (head-to-head)."
+outcomes:
+  primary:
+    - name: "Daytime PaCO2"
+      type: "continuous"
+      unit: "mmHg (MD)"
+  secondary:
+    - {name: "All-cause mortality", type: "binary", unit: "RR"}
+    - {name: "Exacerbation / hospital readmission", type: "binary", unit: "RR"}
+    - {name: "SGRQ total score", type: "continuous", unit: "MD"}
+    - {name: "Adherence (hours/night)", type: "continuous", unit: "MD"}
+setting:
+  timeframe: "2015-2026"
+  geography: "any"
+study_types:
+  include: ["parallel-group RCT", "crossover RCT (first-period data preferred; see decision-log)"]
+  exclude: ["non-randomised", "single-arm", "conference abstract only", "acute exacerbation / inpatient trials", "healthy volunteers", "exercise-only acute physiological studies"]
+analysis_type:
+  preliminary: nma_candidate
+  confirmed: nma
+  confirmation_stage: "05_extraction"
+  rationale: ">=3 distinct interventions (NIV modes, HFNC, CPAP) plus oxygen and standard-care comparators; to be confirmed after screening (network connectivity, transitivity)."
+  single_arm_proportion: "0"
+  transitivity_plausible: "uncertain"
+  network_connected: "yes"
+registration:
+  status: not_registered
+  registry: none
+  id: ""
+  date: ""
+estimand:
+  target_population: "Adults with stable chronic hypercapnic COPD treated at home, as represented by the included trial populations"
+  summary_measure: "PaCO2: MD (mmHg), conditional; mortality and exacerbation: RR"
+  intercurrent_events: "treatment policy (analyse as randomised; non-adherence not excluded)"
+  scale_of_interpretation: "relative effect; absolute effects for mortality/exacerbation from pooled usual-care/oxygen arm baseline risk"
+  mid:
+    value: "PaCO2 3 mmHg; RR 0.80/1.25 for mortality and exacerbation"
+    source: "Pre-specified by the review team (provisional; clinician confirmation required before registration)"
+  pre_specified_effect_modifiers: ["baseline PaCO2", "NIV pressure/intensity", "adherence (hours/night)", "post-exacerbation vs stable population", "follow-up duration"]
+analysis_plan:
+  reference: "long-term oxygen therapy / standard care (decide after network is mapped; recorded in decision-log)"
+  outcomes:
+    - {name: "Daytime PaCO2", measure: MD, mid: "3", mid_source: "provisional, review team (to be confirmed)"}
+    - {name: "All-cause mortality", measure: RR, mid: "1.25", mid_source: "provisional, review team (to be confirmed)"}
+    - {name: "Exacerbation / readmission", measure: RR, mid: "1.25", mid_source: "provisional, review team (to be confirmed)"}
+    - {name: "SGRQ total score", measure: MD, mid: "4", mid_source: "SGRQ COPD minimal clinically important difference (4 points)"}
+  timepoints:
+    applicable: true
+    windows: ["mid:8-26:12", "long:26-60:52"]
+    rule: closest
+    sensitivity_rules: [latest]
+    reason: "PaCO2 and QoL are measured repeatedly; one time point per study per window chosen by the closest-to-target rule."
+  harms_outcomes: ["nasal/skin pressure injury", "aerophagia/bloating", "device-related adverse events", "serious adverse events"]
+  restrictions: ["post_exacerbation_only", "nocturnal_only_hfnc"]
+  software: "R (netmeta/gemtc/meta), nmakit templates"
+certainty:
+  framework: "Core GRADE"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2"
+  rob_me: true

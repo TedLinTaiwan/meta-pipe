@@ -1,0 +1,6 @@
+study,treat1,treat2,te,se,n1,n2,design,timepoint,source,note
+Nagata2018,HFNC,LTOT,-4.1,1.2245,29,29,crossover 6wk,6 wk,"PMID 29283682 abstract: adjusted treatment effect -4.1 mmHg (95% CI -6.5 to -1.7)","SE from CI; n = completers; crossover-adjusted effect"
+Nagata2022,HFNC,LTOT,-2.34,1.057,47,46,parallel 52wk,12 wk (mid window),"PMC9746854 text: change from baseline HFNC -1.65±4.9, LTOT 0.69±5.28","FAS n used (n at 12 wk not reported)"
+Braunlich2019,HFNC,NIV,1.4,0.893,94,94,crossover 6wk,6 wk,"PMC6615713 Table 2: change HFNC -2.8, NIV -4.2; paper's -1.4 (-3.1 to 0.4) is NIV minus NHF","sign reversed to HFNC minus NIV; SE from CI"
+Zhou2017,NIV,LTOT,-6.09,2.81,55,55,parallel 3mo,3 mo (mid window),"PMC5413540 text: change -10.41±0.97 vs -4.32±0.68 mmHg, P=0.03","SE implied by reported P=0.03 (±values inconsistent with the P value)"
+Assiut2020,AVAPS,NIV,-1.7,1.99,20,20,parallel 6mo,6 mo (long window),"PMC7059298 Table 2: 6-mo PaCO2 46.6±3.1 vs 48.3±3.9","post-treatment values; n=20 per arm is the planned size (flow chart n not verified); reported treatment effect (0.6) inconsistent with the table: high risk"

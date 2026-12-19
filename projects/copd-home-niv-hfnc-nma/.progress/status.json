@@ -1,0 +1,126 @@
+{
+  "project_name": "copd-home-niv-hfnc-nma",
+  "project_root": "/home/user/meta-pipe/projects/copd-home-niv-hfnc-nma",
+  "timestamp": "2026-12-19T07:46:04.463084Z",
+  "stages": {
+    "01_protocol": {
+      "stage": "01_protocol",
+      "name": "Protocol Development",
+      "exists": true,
+      "validated": true,
+      "key_files_present": [
+        "pico.yaml",
+        "eligibility.md"
+      ],
+      "key_files_missing": [],
+      "file_count": 11,
+      "last_modified": "2026-12-19T07:45:22.419259"
+    },
+    "02_search": {
+      "stage": "02_search",
+      "name": "Literature Search",
+      "exists": true,
+      "validated": true,
+      "key_files_present": [
+        "round-01/dedupe.bib",
+        "round-01/queries.txt"
+      ],
+      "key_files_missing": [],
+      "file_count": 5,
+      "last_modified": "2026-12-19T07:06:50.576398"
+    },
+    "03_screening": {
+      "stage": "03_screening",
+      "name": "Title/Abstract Screening",
+      "exists": true,
+      "validated": true,
+      "key_files_present": [
+        "round-01/decisions.csv",
+        "round-01/agreement.md"
+      ],
+      "key_files_missing": [],
+      "file_count": 4,
+      "last_modified": "2026-12-19T07:21:22.705928"
+    },
+    "04_fulltext": {
+      "stage": "04_fulltext",
+      "name": "Full-text Retrieval & Screening",
+      "exists": true,
+      "validated": false,
+      "key_files_present": [],
+      "key_files_missing": [
+        "manifest.csv",
+        "fulltext_decisions.csv",
+        "ft_agreement.md"
+      ],
+      "file_count": 1,
+      "last_modified": "2026-12-19T07:33:56.553098"
+    },
+    "05_extraction": {
+      "stage": "05_extraction",
+      "name": "Data Extraction",
+      "exists": true,
+      "validated": false,
+      "key_files_present": [],
+      "key_files_missing": [
+        "round-01/extraction.csv",
+        "data-dictionary.md"
+      ],
+      "file_count": 4,
+      "last_modified": "2026-12-19T07:45:05.747145"
+    },
+    "06_analysis": {
+      "stage": "06_analysis",
+      "name": "Meta-Analysis",
+      "exists": true,
+      "validated": true,
+      "key_files_present": [
+        "figures/",
+        "tables/"
+      ],
+      "key_files_missing": [],
+      "file_count": 12,
+      "last_modified": "2026-12-19T07:45:05.748966"
+    },
+    "07_manuscript": {
+      "stage": "07_manuscript",
+      "name": "Manuscript Assembly",
+      "exists": true,
+      "validated": false,
+      "key_files_present": [],
+      "key_files_missing": [
+        "index.qmd",
+        "manuscript_outline.md"
+      ],
+      "file_count": 1,
+      "last_modified": "2026-12-19T07:45:05.750562"
+    },
+    "08_reviews": {
+      "stage": "08_reviews",
+      "name": "GRADE Assessment",
+      "exists": true,
+      "validated": false,
+      "key_files_present": [],
+      "key_files_missing": [
+        "grade_summary.csv"
+      ],
+      "file_count": 0,
+      "last_modified": null
+    },
+    "09_qa": {
+      "stage": "09_qa",
+      "name": "Quality Assurance",
+      "exists": true,
+      "validated": true,
+      "key_files_present": [
+        "pipeline-checklist.md"
+      ],
+      "key_files_missing": [],
+      "file_count": 1,
+      "last_modified": "2026-12-19T06:40:12.380237"
+    }
+  },
+  "current_stage": "04_fulltext",
+  "completion_percentage": 55,
+  "next_action": "Complete 04_fulltext (Full-text Retrieval & Screening)"
+}

@@ -1,0 +1,4 @@
+PaCO2 common-effect Q = 1.46, df = 2, p = 0.482
+Mortality common-effect Q = 0.33, df = 1, p = 0.567
+PaCO2 tau2 (REML, sens.) = 0
+Mortality tau2 (REML, sens.) = 0

@@ -1,0 +1,5 @@
+study,treat1,treat2,events1,n1,events2,n2,followup,source,note
+Murphy2017,NIV,LTOT,16,57,19,59,12 mo,"PMID 28528348 abstract","deaths at 12 mo; arms: home O2+NIV vs home O2 alone; post-exacerbation persistent hypercapnia"
+Ostergaard2023,NIV,SC,9,28,5,27,12 mo,"PMC10512815 Table 3 (ITT; LT-NIV column first)","stopped early; standard care (59% LTOT)"
+Nagata2022,HFNC,LTOT,2,47,2,46,52 wk,"PMC9746854: two deaths in each group","FAS denominators"
+Zhou2017,NIV,LTOT,0,57,1,58,3 mo,"PMC5413540: one control death; none reported in NIV arm","NIV-arm zero inferred from text (not stated explicitly): low confidence; short follow-up"

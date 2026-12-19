@@ -1,0 +1,2558 @@
+{
+  "meta": {
+    "scanned_at": "2026-12-19T07:02:38+00:00",
+    "positive_control": {
+      "ok": true,
+      "accession": "CRD420251083802",
+      "title": "Comparative Efficacy and Safety of Immunotherapeutic Strategies for Cervical Cancer: A Network Meta-Analysis of Randomized Controlled Trials"
+    },
+    "inplasy_control": {
+      "ok": true,
+      "accession": "INPLASY202030017",
+      "error": null
+    },
+    "osf_control": {
+      "ok": true,
+      "accession": "OSF:apwef",
+      "error": null
+    },
+    "registry_since_year": 2024,
+    "review_since": "2023-12-19",
+    "candidates_file": "../../projects/copd-home-niv-hfnc-nma/01_protocol/competitor-scan/candidates.yaml",
+    "similar": false
+  },
+  "results": [
+    {
+      "id": "copd-home-niv-hfnc",
+      "title": "Home noninvasive ventilation modes and domiciliary high-flow nasal cannula for chronic hypercapnic COPD: a network meta-analysis",
+      "decision": "GO",
+      "reasons": [
+        "competitor scan clean and all manual gates passed"
+      ],
+      "checks": {
+        "prospero": [
+          {
+            "label": "condition AND intervention AND setting, all years",
+            "query": "(\"hypercapnic COPD\" OR \"hypercapnic chronic obstructive pulmonary disease\" OR \"chronic hypercapnic respiratory failure\" OR \"COPD hypercapnia\" OR \"hypercapnic respiratory failure\") AND (\"noninvasive ventilation\" OR \"non-invasive ventilation\" OR NIV OR NPPV OR \"home mechanical ventilation\" OR \"high-flow nasal cannula\" OR HFNC OR \"high flow nasal oxygen\" OR bilevel OR AVAPS OR \"volume-assured\" OR CPAP) AND (home OR domiciliary OR \"long-term\" OR chronic OR stable)",
+            "filters": [],
+            "ok": true,
+            "total_hits": 94,
+            "retrieved": 94,
+            "truncated": false
+          },
+          {
+            "label": "condition AND setting, registry window",
+            "query": "(\"hypercapnic COPD\" OR \"hypercapnic chronic obstructive pulmonary disease\" OR \"chronic hypercapnic respiratory failure\" OR \"COPD hypercapnia\" OR \"hypercapnic respiratory failure\") AND (home OR domiciliary OR \"long-term\" OR chronic OR stable)",
+            "filters": [
+              {
+                "name": "yearfirstpublished",
+                "value": [
+                  "2024",
+                  "2025",
+                  "2026"
+                ]
+              }
+            ],
+            "ok": true,
+            "total_hits": 83,
+            "retrieved": 83,
+            "truncated": false
+          }
+        ],
+        "inplasy": [
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "noninvasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "non-invasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "NIV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "NPPV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "home mechanical ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "high-flow nasal cannula"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "HFNC"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "high flow nasal oxygen"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "bilevel"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "AVAPS"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "volume-assured"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic COPD",
+              "CPAP"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "noninvasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "non-invasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "NIV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "NPPV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "home mechanical ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "high-flow nasal cannula"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "HFNC"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "high flow nasal oxygen"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "bilevel"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "AVAPS"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "volume-assured"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease",
+              "CPAP"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "noninvasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "non-invasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "NIV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "NPPV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "home mechanical ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "high-flow nasal cannula"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "HFNC"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "high flow nasal oxygen"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "bilevel"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "AVAPS"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "volume-assured"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "chronic hypercapnic respiratory failure",
+              "CPAP"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "noninvasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "non-invasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "NIV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "NPPV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "home mechanical ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "high-flow nasal cannula"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "HFNC"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "high flow nasal oxygen"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "bilevel"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "AVAPS"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "volume-assured"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "COPD hypercapnia",
+              "CPAP"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "noninvasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "non-invasive ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "NIV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "NPPV"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "home mechanical ventilation"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "high-flow nasal cannula"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "HFNC"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "high flow nasal oxygen"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "bilevel"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "AVAPS"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "volume-assured"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "hypercapnic respiratory failure",
+              "CPAP"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "hypercapnic COPD"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "hypercapnic chronic obstructive pulmonary disease"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "chronic hypercapnic respiratory failure"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "COPD hypercapnia"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "hypercapnic respiratory failure"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          }
+        ],
+        "osf": [
+          {
+            "title": "hypercapnic COPD",
+            "since": "2024-01-01",
+            "total_hits": 1,
+            "retrieved": 1,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "hypercapnic chronic obstructive pulmonary disease",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "chronic hypercapnic respiratory failure",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "COPD hypercapnia",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "hypercapnic respiratory failure",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          }
+        ],
+        "duplicate_groups": 0,
+        "pubmed": {
+          "query": "(\"hypercapnic COPD\"[tiab] OR \"hypercapnic chronic obstructive pulmonary disease\"[tiab] OR \"chronic hypercapnic respiratory failure\"[tiab] OR \"COPD hypercapnia\"[tiab] OR \"hypercapnic respiratory failure\"[tiab]) AND (\"noninvasive ventilation\"[tiab] OR \"non-invasive ventilation\"[tiab] OR \"NIV\"[tiab] OR \"NPPV\"[tiab] OR \"home mechanical ventilation\"[tiab] OR \"high-flow nasal cannula\"[tiab] OR \"HFNC\"[tiab] OR \"high flow nasal oxygen\"[tiab] OR \"bilevel\"[tiab] OR \"AVAPS\"[tiab] OR \"volume-assured\"[tiab] OR \"CPAP\"[tiab]) AND (\"home\"[tiab] OR \"domiciliary\"[tiab] OR \"long-term\"[tiab] OR \"chronic\"[tiab] OR \"stable\"[tiab]) AND (\"network meta-analysis\"[tiab] OR \"meta-analysis\"[tiab] OR \"systematic review\"[tiab] OR meta-analysis[pt] OR systematic review[pt])",
+          "since": "2023-12-19",
+          "ok": true,
+          "total_hits": 11,
+          "retrieved": 11,
+          "truncated": false
+        },
+        "manual_gates": {
+          "connected_rct_network": true,
+          "transitivity": true,
+          "substantive_novelty": true
+        }
+      },
+      "prospero_hits": [
+        {
+          "accession_number": "CRD420261511847",
+          "title": "Effects of Long-Term Non-Invasive Ventilation in Adults With Chronic or Persistent Hypercapnic COPD: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1511847",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261511847",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "non-invasive ventilation",
+            "long-term",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261511847",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251169778",
+          "title": "Monitoring strategies, ventilator technical characteristics, adjunct airway-clearance techniques, treatment exposure, automated modes and end-of-life practices in home mechanical ventilation for adults with chronic hypercapnic respiratory failure: a systematic review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1169778",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251169778",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "chronic hypercapnic respiratory failure",
+            "hypercapnic respiratory failure",
+            "home mechanical ventilation",
+            "home",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD420251169778",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261467071",
+          "title": "Domiciliary High-Flow Nasal Cannula Therapy in Stable Chronic Hypercapnic COPD: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1467071",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261467071",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "high-flow nasal cannula",
+            "domiciliary",
+            "chronic",
+            "stable"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261467071",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261448358",
+          "title": "High-Flow Nasal Therapy versus Non-Invasive Ventilation for Acute Exacerbations of Chronic Obstructive Pulmonary Disease with Acute Hypercapnic Respiratory Failure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1448358",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261448358",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261448358",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261335613",
+          "title": "Telemonitoring-Supported Follow-up for Long-Term Home Non-Invasive Ventilation in Patients with Chronic Hypercapnic COPD: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1335613",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261335613",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "non-invasive ventilation",
+            "home",
+            "long-term",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD420261335613",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024602761",
+          "title": "High-Flow Nasal Therapy versus Noninvasive Ventilation in the initial management of Acute Exacerbation of Chronic Obstructive Pulmonary Disease with Acute Hypercapnic Respiratory Failure: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "602761",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024602761",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "noninvasive ventilation",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD42024602761",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42022372244",
+          "title": "High-flow nasal cannula versus conventional oxygen therapy for patients with hypercapnic chronic obstructive pulmonary disease: a systematic review and meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "372244",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022372244",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic chronic obstructive pulmonary disease",
+            "high-flow nasal cannula",
+            "chronic"
+          ],
+          "adjudication": "different",
+          "group": "CRD42022372244",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42018038142",
+          "title": "Long-term, high-intensity non-invasive ventilation (NIV) in patients with stable COPD with chronic hypercapnic respiratory failure",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2018,
+          "record_id": "38142",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42018038142",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "chronic hypercapnic respiratory failure",
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "NIV",
+            "long-term",
+            "chronic",
+            "stable"
+          ],
+          "adjudication": "different",
+          "group": "CRD42018038142",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261568130",
+          "title": "High-Flow Nasal Cannula Versus Non-Invasive Ventilation in Hypercapnic Respiratory Failure due to Acute Exacerbation COPD: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1568130",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261568130",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD420261568130",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261554121",
+          "title": "Gradual versus immediate withdrawal of noninvasive ventilation in adults with COPD recovering from acute hypercapnic respiratory failure: a systematic review and meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1554121",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261554121",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "noninvasive ventilation"
+          ],
+          "adjudication": null,
+          "group": "CRD420261554121",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261461671",
+          "title": "High-flow nasal cannula versus noninvasive ventilation for acute hypercapnic respiratory failure in COPD: systematic review and meta-analysis of randomized trials with trial sequential analysis, non-inferiority framework, and Chinese-language evidence",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1461671",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261461671",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "noninvasive ventilation",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD420261461671",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261357559",
+          "title": "Diagnostic Accuracy of the ROX Index for Predicting HFNC Treatment Failure in Acute Hypercapnic COPD Exacerbation: A Systematic Review and Diagnostic Test Accuracy Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1357559",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261357559",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "HFNC"
+          ],
+          "adjudication": null,
+          "group": "CRD420261357559",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261309473",
+          "title": "High-flow nasal cannula compared with non-invasive ventilation for acute hypercapnic respiratory failure in patients with acute exacerbations of COPD: a systematic review and meta-analysis of randomized trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1309473",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261309473",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD420261309473",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261280600",
+          "title": "Comparison between high-flow nasal oxygen therapy and non-invasive ventilation in the treatment of acute hypercapnic respiratory failure: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1280600",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280600",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "high flow nasal oxygen"
+          ],
+          "adjudication": null,
+          "group": "CRD420261280600",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251007298",
+          "title": "High-Flow Nasal Oxygen versus Non-Invasive Ventilation in Acute Hypercapnic Respiratory Failure due to Acute Exacerbation of COPD: A Systematic Review and Meta-Analysis of Randomized Control Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1007298",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251007298",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "high flow nasal oxygen"
+          ],
+          "adjudication": null,
+          "group": "CRD420251007298",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42025649318",
+          "title": "High-Flow Nasal Cannula versus Noninvasive Ventilation in the Treatment of Hypercapnic Respiratory Failure: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "649318",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42025649318",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "noninvasive ventilation",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD42025649318",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251234033",
+          "title": "Extracorporeal CO₂ Removal Integrated With Renal Replacement Therapy (ECCO₂R–RRT) for Acute Hypercapnic Respiratory Failure With Acute Kidney Injury: Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1234033",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251234033",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure"
+          ],
+          "adjudication": null,
+          "group": "CRD420251234033",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42023414810",
+          "title": "Comparing the efficacy of high flow nasal cannula, non-invasive ventilation, or conventional oxygen in adults with hypercapnic respiratory failure: a systematic review and network meta-analysis of randomized trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "414810",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023414810",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD42023414810",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42022337498",
+          "title": "High-flow nasal cannula oxygen therapy for hypercapnic respiratory failure: a systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "337498",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022337498",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "high-flow nasal cannula"
+          ],
+          "adjudication": null,
+          "group": "CRD42022337498",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42020192390",
+          "title": "Review of the safety and efficacy of using nasal high flow oxygen therapy in hypercapnic respiratory failure in the emergency/ acute medicine setting",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "192390",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020192390",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure"
+          ],
+          "adjudication": null,
+          "group": "CRD42020192390",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42017072056",
+          "title": "Efficacy of high-intensity and low-intensity non-invasive positive pressure ventilation in patients with stable hypercapnic COPD: a systematic review and meta-analysis of randomised controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2017,
+          "record_id": "72056",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42017072056",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "stable"
+          ],
+          "adjudication": null,
+          "group": "CRD42017072056",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42015008868",
+          "title": "Transcutaneous carbon dioxide (TcCO2) monitoring in hypercapnic respiratory failure: a systematic review of literature and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2015,
+          "record_id": "8868",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42015008868",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure"
+          ],
+          "adjudication": null,
+          "group": "CRD42015008868",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42012003286",
+          "title": "Systematic review and economic evaluation of the clinical and cost-effectiveness of community based non-invasive ventilation (NIV) in patients with stable end stage COPD with hypercapnic respiratory failure",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2012,
+          "record_id": "3286",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42012003286",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "non-invasive ventilation",
+            "NIV",
+            "stable"
+          ],
+          "adjudication": null,
+          "group": "CRD42012003286",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261603284",
+          "title": "Noninvasive ventilation or continuous positive airway pressure versus oxygen support in adults with de novo acute hypoxaemic respiratory failure: a systematic review and meta-analysis of randomised controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1603284",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261603284",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261611176",
+          "title": "Mortality and peri-intubation complications in adults with severe or progressing acute respiratory failure despite non-invasive support: a prognostic systematic review and meta-analysis of the intubation-related physiological collapse (IRPC) phenotype",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1611176",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261611176",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261586448",
+          "title": "Carbon dioxide clearance with high-flow nasal oxygen in apnoeic, sedated and awake hypercapnic adults: a systematic review and meta-analysis of randomised trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1586448",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261586448",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261587134",
+          "title": "Diagnostic and predictive accuracy of the HACOR score across thresholds and assessment timepoints for noninvasive respiratory support failure in adults with acute respiratory failure: a bivariate and continuous multi-threshold meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1587134",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261587134",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261553508",
+          "title": "Accuracy of diaphragm ultrasound for predicting non-invasive ventilation outcome in adults with acute respiratory failure: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1553508",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261553508",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261568310",
+          "title": "Late failure of non-invasive ventilation in acute exacerbation of COPD: a systematic review and meta-analysis of incidence, timing and mortality",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1568310",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261568310",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261570853",
+          "title": "Deventilation syndrome in adults with chronic obstructive pulmonary disease on long-term noninvasive ventilation: a systematic review of definitions, prevalence, mechanisms and interventions",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1570853",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261570853",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261523538",
+          "title": "Comparative effectiveness of non-invasive respiratory support (HFNC, NIV, and conventional oxygen therapy) in adult acute respiratory failure",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1523538",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261523538",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261538312",
+          "title": "Predictors of non-invasive ventilation (NIV) failure in COPD exacerbation: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1538312",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261538312",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261484671",
+          "title": "Comparison of Clinical Outcomes between High-Flow Nasal Cannula and Noninvasive Ventilation for Acute Exacerbation of Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1484671",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261484671",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261510404",
+          "title": "Predictors and Time Windows of Clinical Deterioration in Adults Presenting to the Emergency Department With Acute Respiratory Distress: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1510404",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261510404",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261490978",
+          "title": "Association of ultrasound-assessed diaphragm dysfunction with non-invasive ventilation failure in acute exacerbation of chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1490978",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261490978",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251252137",
+          "title": "Non-Invasive Ventilation Strategies for Critically Ill Patients in Resource-Limited Settings: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1252137",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251252137",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261404533",
+          "title": "Non-invasive ventilation as a bridge to lung transplantation in cystic fibrosis: a systematic review and illustrative case report",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1404533",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261404533",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261459317",
+          "title": "Efficacy and safety of high-flow nasal cannula versus non-invasive ventilation in AECOPD patients with hypercapnia: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1459317",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261459317",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261449146",
+          "title": "Prognostic accuracy of diaphragm thickening fraction for noninvasive ventilation failure in adults with acute exacerbations of chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1449146",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261449146",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261442149",
+          "title": "Early Non-Invasive Ventilation in Patients with Neuromuscular Diseases: A Systematic Review and Meta-Analysis of Clinical Outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1442149",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261442149",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261432074",
+          "title": "High-flow nasal cannula oxygen in immunocompromised adults with acute hypoxemic respiratory failure: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1432074",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261432074",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261432611",
+          "title": "High-flow nasal cannula oxygen therapy versus conventional oxygen therapy in adults with acute hypoxaemic respiratory failure: an updated systematic review and meta-analysis of randomised controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1432611",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261432611",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261420863",
+          "title": "Continuous Positive Airway Pressure Versus High-Flow Nasal Oxygen in Pneumonia-Related Acute Hypoxemic Respiratory Failure: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1420863",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261420863",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261419997",
+          "title": "Non-invasive respiratory support and airway management strategies in acute poisoning and toxicological emergencies: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1419997",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261419997",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261418180",
+          "title": "Long-term home non-invasive ventilation in patients with chronic obstructive pulmonary disease and persistent hypercapnia after acute exacerbation: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1418180",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261418180",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261357032",
+          "title": "Closed-loop and neurally adjusted non-invasive ventilation versus pressure support ventilation in AECOPD, a systematic review of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1357032",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261357032",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261402563",
+          "title": "Effectiveness of Non-Invasive Ventilation in Reducing Hospital Readmissions in Patients with Obesity Hypoventilation Syndrome: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1402563",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261402563",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261346264",
+          "title": "High-flow nasal cannula versus standard oxygen therapy for adult acute hypoxemic respiratory failure: an updated systematic review and meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1346264",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261346264",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261367056",
+          "title": "High flow compared with conventional oxygen therapy for acute hypoxemic respiratory failure: a systematic review and meta‐analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1367056",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261367056",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261361237",
+          "title": "High-flow nasal cannula versus conventional oxygen therapy in adult patients with acute hypoxemic respiratory failure: an updated meta-analysis of randomized controlled trials with trial sequential analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1361237",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261361237",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261329167",
+          "title": "Efficacy of Non-invasive Positive Pressure Ventilation for Acute Respiratory Failure in Patients with Obesity Hypoventilation Syndrome: A Meta-analysis of Cohort Studies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1329167",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261329167",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261289624",
+          "title": "High-Flow Nasal Cannula versus Noninvasive Ventilation in Critically Ill Patients at High Risk of Reintubation: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1289624",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261289624",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261303985",
+          "title": "High-flow nasal oxygen vs non-invasive ventilation or conventional oxygen therapy for ARDS in immunocompromised or interstitial lung disease patients: An updated systematic review and meta-analysis incorporating recent large-scale trials.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1303985",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261303985",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261293725",
+          "title": "Proprioceptive Neuromuscular Facilitation of Respiratory on weaning success and ICU length of stay in mechanically ventilated patients with Respiratory failure: A Systematic review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1293725",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261293725",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261282845",
+          "title": "High-Flow Nasal Cannula (HFNC) versus Conventional Oxygen Therapy in Prevention of Post-Extubation Hypoxemia: A Systematic Review and Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1282845",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261282845",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261287603",
+          "title": "Prevalence of noninvasive ventilation failure and associated adverse outcomes in emergency department patients with acute hypoxemic respiratory failure: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1287603",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261287603",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261282553",
+          "title": "Nurse-led interventions to improve adherence and clinical outcomes among adults receiving non-invasive ventilation: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1282553",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261282553",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261280591",
+          "title": "Effects of telemedicine interventions on clinical outcomes in patients with chronic obstructive pulmonary disease receiving home noninvasive ventilation: a meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1280591",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280591",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251182881",
+          "title": "Mucoactive agents in critically ill patients with acute respiratory failure: a protocol for an updated systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1182881",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251182881",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261629589",
+          "title": "Neutrophil percentage-to-albumin ratio and all-cause mortality in critically ill adults with sepsis or acute respiratory failure: a systematic review and meta-analysis of prognostic factor studies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1629589",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261629589",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261612129",
+          "title": "Clinical outcomes of long-term opioid therapy for chronic cancer and non-cancer pain in non-dialysis-dependent and hemodialysis-dependent chronic kidney disease: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1612129",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261612129",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261585262",
+          "title": "Acetazolamide for facilitation of weaning from invasive mechanical ventilation in critically ill adults: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1585262",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261585262",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261580075",
+          "title": "Systematic review and meta-analysis of Agreement between peripheral venous and arterial blood gas values in adult emergency department patients.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1580075",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261580075",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261476046",
+          "title": "Renal replacement therapy in diabetic ketoacidosis and continuous therapy-associated euglycaemic ketosis: a systematic review and individual patient data synthesis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1476046",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261476046",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251246005",
+          "title": "Use of oxygen versus air driven nebulizer delivery systems for AECOPD-A systematic review and meta analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1246005",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251246005",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261305875",
+          "title": "Pulmonary adverse events associated with GLP-1 receptor agonists: A Systematic review of respiratory safety signals",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1305875",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261305875",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251273330",
+          "title": "High-Flow Nasal Cannula Compared with Non-Invasive Ventilation in Acute Exacerbation of COPD: An Umbrella Review of Systematic Reviews and Meta analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1273330",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251273330",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251272418",
+          "title": "High-Flow Nasal Cannula, Non-Invasive Ventilation, and Conventional Oxygen Therapy in Acute Respiratory Failure: An Umbrella Review of Systematic Reviews",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1272418",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251272418",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251251038",
+          "title": "Non-invasive neurally adjusted ventilatory assist versus pressure support ventilation for preventing endotracheal intubation in adults with acute exacerbation of chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1251038",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251251038",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251150272",
+          "title": "High-Flow Nasal Cannula vs. Non-Invasive Ventilation in Patients with Acute Hypoxemic Respiratory Failure: Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1150272",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251150272",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251167287",
+          "title": "High-flow nasal cannula versus non-invasive ventilation for patients with chronic obstructive pulmonary disease: An umbrella review of systematic reviews and meta-analyses.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1167287",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251167287",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251115175",
+          "title": "High-flow nasal cannula versus noninvasive ventilation for acute exacerbations of chronic obstructive pulmonary disease with respiratory failure: An updated systematic review and meta-analysis.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1115175",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251115175",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251090046",
+          "title": "The Effect of Non-Invasive Ventilation During Exercise in Chronic Obstructive Pulmonary Disease Patients on exercise capacity: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1090046",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251090046",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251082227",
+          "title": "Comparative Effectiveness of Volume-Assured Versus Pressure-Targeted Non-Invasive Ventilation: A Systematic Review Across Diverse Respiratory Conditions",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1082227",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251082227",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251077541",
+          "title": "Clinical Efficacy of Non-Invasive Ventilation versus High-Flow Nasal Cannula During Intermittent period in Acute Exacerbation of Chronic Obstructive Pulmonary Disease with Respiratory Failure: A Meta-Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1077541",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251077541",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251059277",
+          "title": "Diagnostic Accuracy of Transcutaneous Carbon Dioxide Monitoring Compared to Arterial Blood Gas Analysis in Guiding Acute Noninvasive Ventilation: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1059277",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251059277",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251055213",
+          "title": "Combined High-Flow Nasal Oxygen and Non-Invasive Ventilation versus Monotherapy as the initial ventilatory strategy in Acute Respiratory Failure patients: A Systematic Review and Meta-Analysis of RCTs",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1055213",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251055213",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251048003",
+          "title": "The Effect of Noninvasive Oxygenation Strategies in Immunocompromised Patients with Acute Respiratory Failure: A Systematic Review with Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1048003",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251048003",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251038432",
+          "title": "\"Methods for non-invasive oxygenation in de novo acute hypoxic respiratory failure: systemic review and meta-analysis\"",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1038432",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251038432",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251001760",
+          "title": "Clinical Effectiveness of High-Flow Nasal Cannula Versus Non-Invasive Ventilation in Acute COPD Exacerbations: A Meta-Analysis and Trial Sequential Analysis of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1001760",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251001760",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251002214",
+          "title": "Use of Analgesics or Sedatives to Facilitate Non-Invasive Ventilation Compliance in Patients with Acute Respiratory Failure: A Systematic Review and Network Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1002214",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251002214",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420250652730",
+          "title": "Evaluation of Prognostic Tools in Medical Dispatch and Emergency Settings for Identifying Severity in Dyspneic Patients: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "652730",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420250652730",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420250655155",
+          "title": "The use of high-flow nasal oxygen vs. standard oxygen therapy for acute respiratory failure: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "655155",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420250655155",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42025633169",
+          "title": "Meta-analysis of the efficacy of high-flow nasal oxygen therapy in patients with type II respiratory failure",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "633169",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42025633169",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024601070",
+          "title": "Non-invasive Mechanical Ventilation in patients with exacerbation of Obesity Hypoventilation Syndrome",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "601070",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024601070",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024618044",
+          "title": "Diagnostic accuracy of diaphragmatic ultrasound (USG) in predicting non-invasive ventilation (NIV) failure in patients with acute exacerbation of chronic obstructive pulmonary disease (AECOPD) and respiratory acidosis (RA) - a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "618044",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024618044",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024608837",
+          "title": "The Safety and Efficacy of Nocturnal Noninvasive Positive Pressure Ventilation in Patients with Chronic Obstructive Pulmonary Disease: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "608837",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024608837",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024594253",
+          "title": "High-intensity vs low-intensity positive pressure noninvasive ventilation in patients with chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "594253",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024594253",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024526361",
+          "title": "Comparing the effectiveness and safety of positive airway pressure therapies in Pickwickian syndrome",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "526361",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024526361",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024581616",
+          "title": "Interventions to Improve Adherence to Long-Term Home Noninvasive Ventilation in Adults with Chronic Obstructive Pulmonary Disease: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "581616",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024581616",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024546258",
+          "title": "Does automatic versus manual titration of oxygen flow rate for hospitalised adults with chronic obstructive airways disease improve time in target oxygen range?",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "546258",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024546258",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42023440927",
+          "title": "High-flow Nasal Cannula compared to Non-invasive ventilation for Acute Exacerbation of Chronic Obstructive Pulmonary Disease: Systematic Review and Meta-analysis.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "440927",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023440927",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022384795",
+          "title": "The feasibility and safety of extracorporeal carbon dioxide removal in patients with the acute exacerbation of chronic obstructive pulmonary disease: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "384795",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022384795",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022363665",
+          "title": "Noninvasive positive pressure ventilation versus high-flow nasal cannula oxygen therapy in patients with hypercapnia: a meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "363665",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022363665",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022350337",
+          "title": "High-intensity versus low-intensity noninvasive positive pressure ventilation in patients with chronic obstructive pulmonary disease (COPD): A systematic review and meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "350337",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022350337",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022343981",
+          "title": "Comparison of the efficacy and comfort of high flow nasal cannula with different initial flow settings in adult patients with acute hypoxemic respiratory failure: A systematic review and network meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "343981",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022343981",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42021276116",
+          "title": "The physiological effects of nasal high flow therapy in adults with acute respiratory failure: a systematic review and meta-analysis of randomised controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2021,
+          "record_id": "276116",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42021276116",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42020152125",
+          "title": "High-flow nasal cannula oxygen therapy versus non-invasive ventilation in patients with COPD: a systematic review and meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "152125",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020152125",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42020150670",
+          "title": "The effect of telemedicine in treatment and follow-up for patients receiving long-term mechanical ventilation: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2020,
+          "record_id": "150670",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42020150670",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42019146691",
+          "title": "Effectiveness and Harms of High Flow Nasal Oxygen (HFNO) in Acute Respiratory Failure: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2019,
+          "record_id": "146691",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42019146691",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42019132398",
+          "title": "Nasal vs oronasal non invasive ventilation in chronic hypercapnic patients: an individual data meta-analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2019,
+          "record_id": "132398",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42019132398",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42018095408",
+          "title": "Mucoactives for acute respiratory failure in the critically ill: a protocol for a systematic review",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2018,
+          "record_id": "95408",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42018095408",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42018091592",
+          "title": "Systematic review to establish the effectiveness of high inspiratory positive airway pressure non-invasive ventilation compared to low inspiratory positive airway pressure non-invasive ventilation in chronic obstructive pulmonary disease",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2018,
+          "record_id": "91592",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42018091592",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        }
+      ],
+      "inplasy_hits": [],
+      "osf_hits": [
+        {
+          "accession_number": "OSF:3pxea",
+          "title": "Is AVAPS Superior to BiPAP for Acute Hypercapnic COPD Exacerbations? A Systematic Review and Meta-Analysis",
+          "review_status": "registered",
+          "year_first_published": 2025,
+          "date": "2025-01-05",
+          "template": "OSF Preregistration",
+          "is_review": true,
+          "url": "https://osf.io/3pxea/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic COPD",
+            "AVAPS"
+          ],
+          "adjudication": null,
+          "group": "OSF:3pxea",
+          "also_registered_as": []
+        }
+      ],
+      "pubmed_hits": [
+        {
+          "pmid": "42184693",
+          "title": "High- versus low-intensity noninvasive ventilation in hypercapnic chronic obstructive pulmonary disease: a systematic review and meta-analysis.",
+          "journal": "Respir Med Res",
+          "pubdate": "2026/11/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42184693/",
+          "overlap": "high",
+          "matched_terms": [
+            "hypercapnic chronic obstructive pulmonary disease",
+            "noninvasive ventilation",
+            "chronic"
+          ],
+          "is_nma": false,
+          "adjudication": "different"
+        },
+        {
+          "pmid": "38569922",
+          "title": "Home Respiratory Strategies in Patients With COPD With Chronic Hypercapnic Respiratory Failure.",
+          "journal": "Respir Care",
+          "pubdate": "2024/10/25 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38569922/",
+          "overlap": "partial",
+          "matched_terms": [
+            "chronic hypercapnic respiratory failure",
+            "hypercapnic respiratory failure",
+            "home",
+            "chronic"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "39924425",
+          "title": "High-flow nasal oxygen therapy in patients with hypercapnic respiratory failure: A systematic review and meta-analysis.",
+          "journal": "Eur J Intern Med",
+          "pubdate": "2025/04/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39924425/",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "high flow nasal oxygen"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "40360910",
+          "title": "High flow nasal therapy versus noninvasive ventilation for AECOPD with acute hypercapnic respiratory failure: a meta-analysis of randomized controlled trials.",
+          "journal": "Ann Intensive Care",
+          "pubdate": "2025/05/14 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40360910/",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "noninvasive ventilation"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41005810",
+          "title": "Impact of positive airway pressure for chronic hypercapnic respiratory failure on sleep quality: a systematic review and meta-analysis.",
+          "journal": "Eur Respir Rev",
+          "pubdate": "2025/09/26 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41005810/",
+          "overlap": "partial",
+          "matched_terms": [
+            "chronic hypercapnic respiratory failure",
+            "hypercapnic respiratory failure",
+            "chronic"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41075672",
+          "title": "Positive airway pressure therapies improve sleep architecture in patients with chronic hypercapnic respiratory failure: A systematic review and meta-analysis.",
+          "journal": "Sleep Med Rev",
+          "pubdate": "2025/12/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41075672/",
+          "overlap": "partial",
+          "matched_terms": [
+            "chronic hypercapnic respiratory failure",
+            "hypercapnic respiratory failure",
+            "chronic"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "41630341",
+          "title": "Effectiveness of high-flow nasal cannula in the management of acute hypercapnic respiratory failure: A meta-analysis of randomized controlled trials.",
+          "journal": "Medicine (Baltimore)",
+          "pubdate": "2026/01/30 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41630341/",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "high-flow nasal cannula"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "42252884",
+          "title": "AVAPS Versus BiPAP in Acute Hypercapnic Respiratory Failure: A Systematic Review and Meta-Analysis.",
+          "journal": "COPD",
+          "pubdate": "2026/05/09 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42252884/",
+          "overlap": "partial",
+          "matched_terms": [
+            "hypercapnic respiratory failure",
+            "AVAPS"
+          ],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "38348241",
+          "title": "Home noninvasive ventilation in severe COPD: in whom does it work and how?",
+          "journal": "ERJ Open Res",
+          "pubdate": "2024/02/12 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38348241/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "42068961",
+          "title": "Volume-assured pressure support versus bilevel positive airway pressure in non-invasive ventilation: A systematic review of clinical effectiveness.",
+          "journal": "Respir Investig",
+          "pubdate": "2026/05/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42068961/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "42471821",
+          "title": "Impact of High-Flow Nasal Cannula for Chronic Obstructive Pulmonary Disease Exacerbation: A Systematic Review of Clinical and Physiological Outcomes.",
+          "journal": "Int J Chron Obstruct Pulmon Dis",
+          "pubdate": "2026/07/14 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42471821/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        }
+      ],
+      "similar_reviews": [],
+      "active_competitors": [],
+      "equivalent_reviews": [],
+      "needs_adjudication": [],
+      "latest_review": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+candidates:
+  - id: copd-home-niv-hfnc
+    title: "Home noninvasive ventilation modes and domiciliary high-flow nasal cannula for chronic hypercapnic COPD: a network meta-analysis"
+    review_question: "How do home NIV modes, domiciliary HFNC, CPAP and oxygen compare for PaCO2, mortality and exacerbation in chronic hypercapnic COPD?"
+    analysis: nma
+    pico:
+      condition: ["hypercapnic COPD", "hypercapnic chronic obstructive pulmonary disease", "chronic hypercapnic respiratory failure", "COPD hypercapnia", "hypercapnic respiratory failure"]
+      setting: ["home", "domiciliary", "long-term", "chronic", "stable"]
+      population: ["stable chronic hypercapnic COPD at home"]
+      intervention: ["noninvasive ventilation", "non-invasive ventilation", "NIV", "NPPV", "home mechanical ventilation", "high-flow nasal cannula", "HFNC", "high flow nasal oxygen", "bilevel", "AVAPS", "volume-assured", "CPAP"]
+      comparator: ["long-term oxygen therapy", "oxygen", "standard care"]
+      outcomes: ["PaCO2", "mortality", "exacerbation", "readmission"]
+    assessments: {connected_rct_network: true, transitivity: true, substantive_novelty: true}
+    adjudications:
+      CRD420261448358: {verdict: different, note: "acute exacerbation HFNC vs NIV; our population is stable chronic home therapy"}
+      CRD42024602761: {verdict: different, note: "acute exacerbation HFNC vs NIV initial management"}
+      CRD420261335613: {verdict: different, note: "telemonitoring follow-up strategy, not ventilation mode comparison"}
+      CRD420251169778: {verdict: different, note: "descriptive SR of monitoring/technical features of home MV; title-level only, record page unreadable"}
+      CRD420261511847: {verdict: different, note: "pairwise long-term NIV vs control meta-analysis; not an NMA across modes/HFNC/CPAP/oxygen. Title-level only; re-check PICO before protocol registration"}
+      CRD420261467071: {verdict: different, note: "pairwise domiciliary HFNC meta-analysis; our NMA adds NIV modes/CPAP/oxygen nodes. Title-level only; re-check"}
+      CRD42022372244: {verdict: different, note: "2022 HFNC vs conventional oxygen pairwise, stale registration; title-level only"}
+      CRD42018038142: {verdict: different, note: "2018 registration, high-intensity NIV pairwise, stale; title-level only"}
+      PMID:42184693: {verdict: different, note: "published pairwise HI- vs LI-NPPV (8 RCTs, acute+stable pooled by setting); no HFNC/CPAP/oxygen nodes, no network; key source for screening overlap"}
