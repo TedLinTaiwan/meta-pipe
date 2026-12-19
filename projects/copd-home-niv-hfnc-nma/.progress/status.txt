@@ -5,7 +5,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/copd-home-niv-hfnc-nma
-⏰ Checked: 2026-12-19T08:13:54.091645Z
+⏰ Checked: 2026-12-19T11:11:33.987297Z
 ✅ Completion: 55%
 🎯 Current Stage: 04_fulltext
 ➡️  Next Action: Complete 04_fulltext (Full-text Retrieval & Screening)
@@ -45,8 +45,8 @@ STAGE PROGRESS:
    ✓ Present: figures/, tables/
 
 🔄 07_manuscript - Manuscript Assembly
-   Files: 1
-   Last Modified: 2026-12-19T07:45:05.750562
+   Files: 2
+   Last Modified: 2026-12-19T08:26:12.354514
    ✗ Missing: index.qmd, manuscript_outline.md
 
 🔄 08_reviews - GRADE Assessment

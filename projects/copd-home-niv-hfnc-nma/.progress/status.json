@@ -1,7 +1,7 @@
 {
   "project_name": "copd-home-niv-hfnc-nma",
   "project_root": "/home/user/meta-pipe/projects/copd-home-niv-hfnc-nma",
-  "timestamp": "2026-12-19T08:13:54.181567Z",
+  "timestamp": "2026-12-19T11:11:34.056268Z",
   "stages": {
     "01_protocol": {
       "stage": "01_protocol",
@@ -92,8 +92,8 @@
         "index.qmd",
         "manuscript_outline.md"
       ],
-      "file_count": 1,
-      "last_modified": "2026-12-19T07:45:05.750562"
+      "file_count": 2,
+      "last_modified": "2026-12-19T08:26:12.354514"
     },
     "08_reviews": {
       "stage": "08_reviews",

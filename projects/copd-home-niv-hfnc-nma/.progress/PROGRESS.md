@@ -1,6 +1,6 @@
 # Pipeline progress — copd-home-niv-hfnc-nma
 
-_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:13:53Z (session `b2400f0d`)._
+_Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T11:11:33Z (session `b2400f0d`)._
 
 | Stage | What it holds | Done | Files |
 |---|---|---|---|
@@ -10,7 +10,7 @@ _Snapshot written by tooling/hooks/pipeline-progress.sh at 2026-12-19T08:13:53Z 
 | 04_fulltext | PDFs, full-text eligibility | ✅ | 1 |
 | 05_extraction | Extraction database | ✅ | 4 |
 | 06_analysis | R scripts, figures, tables | ✅ | 12 |
-| 07_manuscript | Quarto manuscript | ✅ | 1 |
+| 07_manuscript | Quarto manuscript | ✅ | 2 |
 | 08_reviews | GRADE, risk of bias | ⬜ | 0 |
 | 09_qa | QA, checklists, readiness | ✅ | 1 |
 
@@ -35,7 +35,7 @@ warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be remo
 ============================================================
 
 📁 Location: /home/user/meta-pipe/projects/copd-home-niv-hfnc-nma
-⏰ Checked: 2026-12-19T08:13:54.024199Z
+⏰ Checked: 2026-12-19T11:11:33.922099Z
 ✅ Completion: 55%
 🎯 Current Stage: 04_fulltext
 ➡️  Next Action: Complete 04_fulltext (Full-text Retrieval & Screening)
