@@ -1,7 +1,7 @@
 {
   "project_name": "copd-home-niv-hfnc-nma",
   "project_root": "/home/user/meta-pipe/projects/copd-home-niv-hfnc-nma",
-  "timestamp": "2026-12-19T07:46:04.463084Z",
+  "timestamp": "2026-12-19T07:55:33.473972Z",
   "stages": {
     "01_protocol": {
       "stage": "01_protocol",
